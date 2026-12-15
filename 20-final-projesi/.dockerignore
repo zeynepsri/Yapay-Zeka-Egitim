@@ -1,0 +1,6 @@
+__pycache__/
+modeller/
+deneyler/
+toplanan/
+ciktilar/
+test_*.py
